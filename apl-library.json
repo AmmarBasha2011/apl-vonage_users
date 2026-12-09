@@ -1,20 +1,20 @@
 {
-  "name": "vonage_users",
-  "package": "vonage-users",
-  "version": "1.0.0",
-  "title": "مكتبة vonage_users — مكتبة vonage_users للغة APL للغة APL",
-  "description": "مكتبة vonage_users للغة APL. كلمات عربية للغة APL تلف حزمة vonage_users.",
-  "entry": "vonage_users_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "vonage-users"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "vonage_users"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-vonage_users"
+ "name": "vonage_users",
+ "package": "vonage-users",
+ "version": "1.0.0",
+ "title": "مكتبة vonage_users للغة APL",
+ "description": "مكتبة vonage_users للغة APL. كلمات عربية للغة APL تلف حزمة vonage_users.",
+ "entry": "vonage_users_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "vonage-users"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "vonage_users"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-vonage_users"
 }
